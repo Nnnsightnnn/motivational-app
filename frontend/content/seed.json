@@ -1,35 +1,22 @@
 {
-  "version": 5,
+  "version": 6,
   "tag_vocabulary": {
     "mood": ["anxious", "wired", "flat", "sad", "frustrated", "scattered", "overwhelmed"],
     "need": ["grounding", "calming", "focusing", "energizing", "perspective", "self-compassion", "hype"],
     "context": ["morning", "late-night", "pre-task", "post-conflict"],
-    "ring": ["earth", "water", "fire", "wind", "void"]
+    "ring": ["earth", "water", "fire", "wind", "void"],
+    "theme": ["creative"]
   },
   "items": [
-    {
-      "id": "q-01",
-      "type": "quote",
-      "source_type": "curated",
-      "text": "You have power over your mind — not outside events. Realize this, and you will find strength.",
-      "attribution": "Marcus Aurelius",
-      "tags": ["overwhelmed", "frustrated", "perspective", "grounding", "wind"]
-    },
-    {
-      "id": "q-02",
-      "type": "quote",
-      "source_type": "curated",
-      "text": "Between stimulus and response there is a space. In that space is our power to choose our response.",
-      "attribution": "Viktor Frankl",
-      "tags": ["frustrated", "wired", "post-conflict", "perspective", "wind"]
-    },
     {
       "id": "q-03",
       "type": "quote",
       "source_type": "curated",
-      "text": "He who has a why to live for can bear almost any how.",
-      "attribution": "Friedrich Nietzsche",
-      "tags": ["flat", "sad", "overwhelmed", "perspective", "wind"]
+      "text": "He who has a why to live for can bear with almost any how.",
+      "attribution": "Friedrich Nietzsche, as quoted in Viktor Frankl, Man's Search for Meaning",
+      "tags": ["flat", "sad", "overwhelmed", "perspective", "wind"],
+      "source": "Frankl, Man's Search for Meaning (scan on Internet Archive); original in Nietzsche, Twilight of the Idols, Maxims 12",
+      "evidence_url": "https://archive.org/details/manssearchformea0000fran_r8s9"
     },
     {
       "id": "q-04",
@@ -37,88 +24,88 @@
       "source_type": "curated",
       "text": "The obstacle in the path becomes the path. Never forget, within every obstacle is an opportunity to improve our condition.",
       "attribution": "Ryan Holiday",
-      "tags": ["frustrated", "overwhelmed", "perspective", "pre-task", "wind"]
+      "tags": ["frustrated", "overwhelmed", "perspective", "pre-task", "wind"],
+      "source": "Ryan Holiday, The Obstacle Is the Way (2014), closing parable of the king's boulder",
+      "evidence_url": "https://archive.org/details/obstacleiswaytim0000holi"
     },
     {
       "id": "q-05",
       "type": "quote",
       "source_type": "curated",
-      "text": "You cannot stop the waves, but you can learn to surf.",
-      "attribution": "Jon Kabat-Zinn",
-      "tags": ["anxious", "overwhelmed", "calming", "perspective", "water"]
-    },
-    {
-      "id": "q-06",
-      "type": "quote",
-      "source_type": "curated",
-      "text": "What we do now echoes in eternity.",
-      "attribution": "Marcus Aurelius",
-      "tags": ["flat", "energizing", "pre-task", "perspective", "fire"]
+      "text": "You can't stop the waves, but you can learn to surf.",
+      "attribution": "Jon Kabat-Zinn, Wherever You Go, There You Are (1994)",
+      "tags": ["anxious", "overwhelmed", "calming", "perspective", "water"],
+      "source": "Wherever You Go, There You Are, chapter title, p. 30 (Hyperion, 1994)",
+      "evidence_url": "https://archive.org/details/whereveryougothe0000kaba"
     },
     {
       "id": "q-07",
       "type": "quote",
       "source_type": "curated",
       "text": "We suffer more often in imagination than in reality.",
-      "attribution": "Seneca",
-      "tags": ["anxious", "wired", "perspective", "calming", "wind"]
+      "attribution": "Seneca, Moral Letters to Lucilius 13.4 (trans. Richard M. Gummere)",
+      "tags": ["anxious", "wired", "perspective", "calming", "wind"],
+      "source": "Seneca, Epistulae Morales 13.4, Gummere translation (Loeb, 1917-25)",
+      "evidence_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_13"
     },
     {
       "id": "q-08",
       "type": "quote",
       "source_type": "curated",
-      "text": "If you are distressed by anything external, the pain is not due to the thing itself, but to your estimate of it; and this you have the power to revoke at any moment.",
-      "attribution": "Marcus Aurelius",
-      "tags": ["frustrated", "post-conflict", "perspective", "wind"]
-    },
-    {
-      "id": "q-09",
-      "type": "quote",
-      "source_type": "curated",
-      "text": "You are the sky. Everything else — it's just the weather.",
-      "attribution": "Pema Chödrön",
-      "tags": ["sad", "overwhelmed", "anxious", "perspective", "self-compassion", "void"]
+      "text": "If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgment about it. And it is in thy power to wipe out this judgment now.",
+      "attribution": "Marcus Aurelius, Meditations VIII.47 (trans. George Long)",
+      "tags": ["frustrated", "post-conflict", "perspective", "wind"],
+      "source": "Thoughts of Marcus Aurelius Antoninus, trans. George Long, Book VIII.47 (Project Gutenberg #15877)",
+      "evidence_url": "https://www.gutenberg.org/ebooks/15877"
     },
     {
       "id": "q-10",
       "type": "quote",
       "source_type": "curated",
-      "text": "First, say to yourself what you would be; and then do what you have to do.",
-      "attribution": "Epictetus",
-      "tags": ["scattered", "flat", "focusing", "pre-task", "fire"]
+      "text": "First say to yourself what you would be; and then do what you have to do.",
+      "attribution": "Epictetus, Discourses III.23 (trans. Thomas Wentworth Higginson)",
+      "tags": ["scattered", "flat", "focusing", "pre-task", "fire"],
+      "source": "Epictetus, Discourses III.23.1; Higginson translation, Discourses and Enchiridion",
+      "evidence_url": "https://archive.org/details/discoursesenchir00epic"
     },
     {
       "id": "q-11",
       "type": "quote",
       "source_type": "curated",
-      "text": "Do not pray for an easy life, pray for the strength to endure a difficult one.",
-      "attribution": "Bruce Lee",
-      "tags": ["overwhelmed", "sad", "energizing", "perspective", "fire"]
+      "text": "Do not pray for easy lives. Pray to be stronger men! Do not pray for tasks equal to your powers. Pray for powers equal to your tasks.",
+      "attribution": "Phillips Brooks, 'Going up to Jerusalem', Twenty Sermons (1886)",
+      "tags": ["overwhelmed", "sad", "energizing", "perspective", "fire"],
+      "source": "Wikiquote, Phillips Brooks; Twenty Sermons (1886), p. 330",
+      "evidence_url": "https://en.wikiquote.org/wiki/Phillips_Brooks"
     },
     {
       "id": "q-12",
       "type": "quote",
       "source_type": "curated",
-      "text": "The wound is the place where the Light enters you.",
-      "attribution": "Rumi",
-      "tags": ["sad", "self-compassion", "perspective", "late-night", "void"]
+      "text": "Don't turn your head. Keep looking at the bandaged place. That's where the light enters you.",
+      "attribution": "Rumi, in Coleman Barks's English version",
+      "tags": ["sad", "self-compassion", "perspective", "late-night", "void"],
+      "source": "'Childhood Friends', in Coleman Barks, Delicious Laughter (1990); quoted in Saki Santorelli, Heal Thy Self (1999)"
     },
-
     {
       "id": "m-01",
       "type": "quote",
       "source_type": "curated",
       "text": "Do nothing which is of no use.",
-      "attribution": "Miyamoto Musashi",
-      "tags": ["scattered", "frustrated", "focusing", "pre-task", "fire"]
+      "attribution": "Miyamoto Musashi, The Book of Five Rings, Ground Book (trans. Victor Harris)",
+      "tags": ["scattered", "frustrated", "focusing", "pre-task", "fire"],
+      "source": "Go Rin no Sho (1645), Ground Book, the nine principles; Harris translation (Overlook 1974; Bantam 1982)",
+      "evidence_url": "https://archive.org/details/bookoffiveringsg00miya"
     },
     {
       "id": "m-02",
       "type": "quote",
       "source_type": "curated",
       "text": "From one thing, know ten thousand things.",
-      "attribution": "Miyamoto Musashi",
-      "tags": ["scattered", "overwhelmed", "perspective", "focusing", "void"]
+      "attribution": "Miyamoto Musashi, The Book of Five Rings, Ground Book (trans. Victor Harris)",
+      "tags": ["scattered", "overwhelmed", "perspective", "focusing", "void"],
+      "source": "Go Rin no Sho (1645), Ground Book; Harris translation (Bantam 1982)",
+      "evidence_url": "https://archive.org/details/bookoffiveringsg00miya"
     },
     {
       "id": "m-03",
@@ -153,54 +140,64 @@
       "duration_sec": 60,
       "tags": ["anxious", "overwhelmed", "late-night", "self-compassion", "void"]
     },
-
     {
       "id": "j-01",
       "type": "quote",
       "source_type": "curated",
       "text": "Discipline equals freedom.",
       "attribution": "Jocko Willink",
-      "tags": ["flat", "scattered", "focusing", "energizing", "pre-task", "fire"]
+      "tags": ["flat", "scattered", "focusing", "energizing", "pre-task", "fire"],
+      "source": "Jocko Willink, Discipline Equals Freedom: Field Manual (St. Martin's, 2017), the book's title and motto",
+      "evidence_url": "https://us.macmillan.com/tradebooksforcourses/academictrade/9781250274434/disciplineequalsfreedom"
     },
     {
       "id": "j-02",
       "type": "quote",
       "source_type": "curated",
-      "text": "Don't expect to be motivated every day to get out there and make things happen. Don't count on motivation. Count on discipline.",
-      "attribution": "Jocko Willink",
-      "tags": ["flat", "scattered", "energizing", "pre-task", "focusing", "fire"]
+      "text": "Don't expect to be motivated every day to get out there and make things happen. You won't be. Don't count on motivation. Count on discipline.",
+      "attribution": "Jocko Willink, Discipline Equals Freedom: Field Manual (2017)",
+      "tags": ["flat", "scattered", "energizing", "pre-task", "focusing", "fire"],
+      "source": "Discipline Equals Freedom: Field Manual; Willink on The Tim Ferriss Show (2018)",
+      "evidence_url": "https://tim.blog/2018/06/04/the-tim-ferriss-show-transcripts-jocko-willink-on-discipline-leadership-and-overcoming-doubt/"
     },
     {
       "id": "j-03",
       "type": "quote",
       "source_type": "curated",
-      "text": "There is no easy way. There is only hard work, late nights, early mornings, practice, repetition, sweat, frustration, and discipline.",
+      "text": "There is no easy way. There is only hard work, late nights, early mornings, practice, rehearsal, repetitions, study, sweat, blood, toil, frustration, and discipline.",
       "attribution": "Jocko Willink",
-      "tags": ["overwhelmed", "frustrated", "perspective", "energizing", "fire"]
+      "tags": ["overwhelmed", "frustrated", "perspective", "energizing", "fire"],
+      "source": "Discipline Equals Freedom: Field Manual (St. Martin's Press, 2017)"
     },
     {
       "id": "j-04",
       "type": "quote",
       "source_type": "curated",
-      "text": "Hesitation allows the moment to pass and the opportunity to be lost. So we must defeat it.",
-      "attribution": "Jocko Willink",
-      "tags": ["scattered", "anxious", "pre-task", "energizing", "focusing", "fire"]
+      "text": "Hesitation defeats us. So we must defeat it.",
+      "attribution": "Jocko Willink, Discipline Equals Freedom: Field Manual (2017)",
+      "tags": ["scattered", "anxious", "pre-task", "energizing", "focusing", "fire"],
+      "source": "Discipline Equals Freedom: Field Manual, 'Hesitation is the enemy' section",
+      "evidence_url": "https://archive.org/details/disciplineequals0000will"
     },
     {
       "id": "j-05",
       "type": "quote",
       "source_type": "curated",
-      "text": "“How do I wake up early?” Wake up early. “How do I get tougher?” Be tougher. “How do I work out every day?” Work out every day.",
-      "attribution": "Jocko Willink",
-      "tags": ["flat", "scattered", "morning", "energizing", "pre-task", "fire"]
+      "text": "People ask me, \"How do I get tougher?\" Be tougher. \"How can I wake up early in the morning?\" Wake up early.",
+      "attribution": "Jocko Willink, Discipline Equals Freedom: Field Manual (2017)",
+      "tags": ["flat", "scattered", "morning", "energizing", "pre-task", "fire"],
+      "source": "Discipline Equals Freedom: Field Manual",
+      "evidence_url": "https://archive.org/details/disciplineequals0000will"
     },
     {
       "id": "j-06",
       "type": "quote",
       "source_type": "curated",
-      "text": "There is no one else to blame. Acknowledge the mistakes, take ownership, and develop a plan to win.",
-      "attribution": "Jocko Willink, Extreme Ownership",
-      "tags": ["frustrated", "post-conflict", "perspective", "focusing", "wind"]
+      "text": "Leaders must own everything in their world. There is no one else to blame.",
+      "attribution": "Jocko Willink and Leif Babin, Extreme Ownership (2015)",
+      "tags": ["frustrated", "post-conflict", "perspective", "focusing", "wind"],
+      "source": "Extreme Ownership: How U.S. Navy SEALs Lead and Win, Introduction",
+      "evidence_url": "https://archive.org/details/extremeownership0000will"
     },
     {
       "id": "j-07",
@@ -208,7 +205,9 @@
       "source_type": "curated",
       "text": "It's not what you preach, it's what you tolerate.",
       "attribution": "Jocko Willink",
-      "tags": ["post-conflict", "frustrated", "perspective", "wind"]
+      "tags": ["post-conflict", "frustrated", "perspective", "wind"],
+      "source": "Jocko Willink and Leif Babin, Extreme Ownership (2015): 'When it comes to standards, as a leader, it's not what you preach, it's what you tolerate.'",
+      "evidence_url": "https://archive.org/details/extremeownership0000will"
     },
     {
       "id": "j-08",
@@ -218,7 +217,6 @@
       "attribution": "Jocko Willink — Good",
       "tags": ["frustrated", "overwhelmed", "post-conflict", "perspective", "energizing", "fire"]
     },
-
     {
       "id": "g-01",
       "type": "grounding",
@@ -282,7 +280,6 @@
       "duration_sec": 90,
       "tags": ["sad", "overwhelmed", "self-compassion", "grounding", "late-night", "void"]
     },
-
     {
       "id": "b-01",
       "type": "breath",
@@ -328,7 +325,6 @@
       "duration_sec": 90,
       "tags": ["wired", "anxious", "overwhelmed", "calming", "water"]
     },
-
     {
       "id": "r-01",
       "type": "reframe",
@@ -393,7 +389,6 @@
       "attribution": "Emotion as information",
       "tags": ["frustrated", "sad", "anxious", "post-conflict", "perspective", "wind"]
     },
-
     {
       "id": "a-01",
       "type": "action",
@@ -472,95 +467,69 @@
       "source_type": "curated",
       "text": "Stay hard.",
       "attribution": "David Goggins",
-      "tags": ["hype", "fire", "energizing", "flat", "pre-task"]
+      "tags": ["hype", "fire", "energizing", "flat", "pre-task"],
+      "source": "David Goggins's catchphrase; Goggins, LLC filed STAY HARD trademark applications (2020, 2023)",
+      "evidence_url": "https://trademark.justia.com/owners/goggins-llc-3421657"
     },
     {
       "id": "h-q-02",
       "type": "quote",
       "source_type": "curated",
-      "text": "When you think you're done, you're only at 40% of what your body's capable of. That's just the way we're built.",
-      "attribution": "David Goggins",
-      "tags": ["hype", "fire", "energizing", "flat", "overwhelmed", "pre-task"]
-    },
-    {
-      "id": "h-q-03",
-      "type": "quote",
-      "source_type": "curated",
-      "text": "It's so easy to be great today, because everyone else is weak. If you have any mental toughness, any fraction of self-discipline — the world is yours.",
-      "attribution": "David Goggins",
-      "tags": ["hype", "fire", "energizing", "pre-task", "morning"]
+      "text": "When your mind is telling you you're done, you're really only 40 percent done.",
+      "attribution": "David Goggins, as quoted by Jesse Itzler in Living with a SEAL (2015)",
+      "tags": ["hype", "fire", "energizing", "flat", "overwhelmed", "pre-task"],
+      "source": "Jesse Itzler, Living with a SEAL (2015); Itzler in Fortune (2016)",
+      "evidence_url": "https://fortune.com/2016/02/24/navy-seal-secret-mental-toughness/"
     },
     {
       "id": "h-q-04",
       "type": "quote",
       "source_type": "curated",
-      "text": "Far better is it to dare mighty things, to win glorious triumphs, even though checkered by failure, than to rank with those poor spirits who neither enjoy much nor suffer much.",
-      "attribution": "Theodore Roosevelt",
-      "tags": ["hype", "fire", "energizing", "perspective", "pre-task"]
+      "text": "Far better it is to dare mighty things, to win glorious triumphs, even though checkered by failure, than to take rank with those poor spirits who neither enjoy much nor suffer much, because they live in the gray twilight that knows not victory nor defeat.",
+      "attribution": "Theodore Roosevelt, 'The Strenuous Life', speech in Chicago, April 10, 1899",
+      "tags": ["hype", "fire", "energizing", "perspective", "pre-task"],
+      "source": "The Strenuous Life (1899), Wikisource text",
+      "evidence_url": "https://en.wikisource.org/wiki/The_Strenuous_Life"
     },
     {
       "id": "h-q-05",
       "type": "quote",
       "source_type": "curated",
-      "text": "I hated every minute of training, but I said, 'Don't quit. Suffer now and live the rest of your life as a champion.'",
-      "attribution": "Muhammad Ali",
-      "tags": ["hype", "fire", "energizing", "flat", "pre-task"]
-    },
-    {
-      "id": "h-q-06",
-      "type": "quote",
-      "source_type": "curated",
-      "text": "I have nothing in common with lazy people who blame others for their lack of success. Great things come from hard work and perseverance. No excuses.",
-      "attribution": "Kobe Bryant",
-      "tags": ["hype", "fire", "energizing", "frustrated", "pre-task"]
+      "text": "I hated every minute of it. But I said to myself, 'Suffer now, and live the rest of your life as a champion.'",
+      "attribution": "Muhammad Ali, on training, Newsweek, 25 September 1978",
+      "tags": ["hype", "fire", "energizing", "flat", "pre-task"],
+      "source": "Pete Axthelm and Peter Bonventre, 'Ali: Born Again!', Newsweek, 25 Sept 1978 (Wikiquote, sourced)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Muhammad_Ali"
     },
     {
       "id": "h-q-07",
       "type": "quote",
       "source_type": "curated",
-      "text": "Strength does not come from winning. Your struggles develop your strengths. When you decide not to surrender, that is strength.",
-      "attribution": "Arnold Schwarzenegger",
-      "tags": ["hype", "fire", "energizing", "perspective", "overwhelmed"]
-    },
-    {
-      "id": "h-q-08",
-      "type": "quote",
-      "source_type": "curated",
-      "text": "Discipline equals freedom.",
-      "attribution": "Jocko Willink",
-      "tags": ["hype", "fire", "energizing", "scattered", "pre-task"]
+      "text": "Strength does not come from winning. Your struggles develop your strengths. When you go through hardships and decide not to surrender, that is strength.",
+      "attribution": "Arnold Schwarzenegger, Boston Globe interview, 9 May 1982",
+      "tags": ["hype", "fire", "energizing", "perspective", "overwhelmed"],
+      "source": "Marian Christy, 'Winning according to Schwarzenegger', Boston Globe, 9 May 1982, p. 51 (Wikiquote, sourced)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Arnold_Schwarzenegger"
     },
     {
       "id": "h-q-09",
       "type": "quote",
       "source_type": "curated",
-      "text": "Waste no more time arguing what a good man should be. Be one.",
-      "attribution": "Marcus Aurelius",
-      "tags": ["hype", "fire", "energizing", "perspective", "pre-task"]
-    },
-    {
-      "id": "h-q-10",
-      "type": "quote",
-      "source_type": "curated",
-      "text": "If you set your goals ridiculously high and it's a failure, you will fail above everyone else's success.",
-      "attribution": "James Cameron",
-      "tags": ["hype", "fire", "energizing", "perspective"]
-    },
-    {
-      "id": "h-q-11",
-      "type": "quote",
-      "source_type": "curated",
-      "text": "Don't pray for an easy life. Pray for the strength to endure a difficult one.",
-      "attribution": "Bruce Lee",
-      "tags": ["hype", "fire", "energizing", "overwhelmed", "perspective"]
+      "text": "Put an end once for all to this discussion of what a good man should be, and be one.",
+      "attribution": "Marcus Aurelius, Meditations X.16 (trans. C. R. Haines, Loeb, 1916)",
+      "tags": ["hype", "fire", "energizing", "perspective", "pre-task"],
+      "source": "Meditations X.16, Haines translation, Loeb Classical Library 58",
+      "evidence_url": "https://en.wikiquote.org/wiki/Marcus_Aurelius"
     },
     {
       "id": "h-q-12",
       "type": "quote",
       "source_type": "curated",
-      "text": "The only place success comes before work is in the dictionary.",
-      "attribution": "Vince Lombardi",
-      "tags": ["hype", "fire", "energizing", "scattered", "pre-task"]
+      "text": "The only place where success comes before work is in the dictionary.",
+      "attribution": "Anonymous (often attributed to Vince Lombardi)",
+      "tags": ["hype", "fire", "energizing", "scattered", "pre-task"],
+      "source": "Quote Investigator, 'The Dictionary Is the Only Place Where Success Comes Before Work'",
+      "evidence_url": "https://quoteinvestigator.com/2014/10/20/dict/"
     },
     {
       "id": "h-r-01",
@@ -955,6 +924,1574 @@
       "media_type": "image",
       "usage": "standalone",
       "tags": ["flat", "perspective", "energizing", "frustrated", "wind"]
+    },
+    {
+      "id": "s-q-001",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "If you have built castles in the air, your work need not be lost; that is where they should be. Now put the foundations under them.",
+      "attribution": "Henry David Thoreau",
+      "tags": ["creative", "energizing", "flat", "wind"],
+      "source": "Walden, 1854, ch. 18 'Conclusion'",
+      "evidence_url": "https://en.wikiquote.org/wiki/Walden"
+    },
+    {
+      "id": "s-q-002",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Only that day dawns to which we are awake. There is more day to dawn. The sun is but a morning star.",
+      "attribution": "Henry David Thoreau",
+      "tags": ["morning", "perspective", "flat", "void"],
+      "source": "Walden, 1854, ch. 18 'Conclusion' (final lines)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Walden"
+    },
+    {
+      "id": "s-q-003",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Tell me, what is it you plan to do / with your one wild and precious life?",
+      "attribution": "Mary Oliver",
+      "tags": ["perspective", "flat", "morning", "void"],
+      "source": "'The Summer Day', House of Light, 1990 (reprinted in New and Selected Poems, 1992)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Mary_Oliver"
+    },
+    {
+      "id": "s-q-004",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "We shall not cease from exploration / And the end of all our exploring / Will be to arrive where we started / And know the place for the first time.",
+      "attribution": "T. S. Eliot",
+      "tags": ["perspective", "sad", "late-night", "void"],
+      "source": "'Little Gidding', part V, 1942 (Four Quartets)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Four_Quartets"
+    },
+    {
+      "id": "s-q-005",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Ah, but a man's reach should exceed his grasp, / Or what's a heaven for?",
+      "attribution": "Robert Browning",
+      "tags": ["energizing", "creative", "flat", "fire"],
+      "source": "'Andrea del Sarto', Men and Women, 1855",
+      "evidence_url": "https://en.wikiquote.org/wiki/Robert_Browning"
+    },
+    {
+      "id": "s-q-006",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Come, my friends. / 'Tis not too late to seek a newer world. … for my purpose holds / To sail beyond the sunset, and the baths / Of all the western stars, until I die.",
+      "attribution": "Alfred, Lord Tennyson",
+      "tags": ["energizing", "perspective", "sad", "water"],
+      "source": "'Ulysses', 1842, lines 56-61",
+      "evidence_url": "https://en.wikiquote.org/wiki/Alfred,_Lord_Tennyson"
+    },
+    {
+      "id": "s-q-007",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "When a man does not know what harbour he is making for, no wind is the right wind.",
+      "attribution": "Seneca",
+      "tags": ["focusing", "scattered", "pre-task", "wind"],
+      "source": "Moral Letters to Lucilius, Letter 71 'On the supreme good', trans. Richard M. Gummere (Loeb, 1917-25)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Seneca_the_Younger"
+    },
+    {
+      "id": "s-q-008",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Every day is a journey, and the journey itself is home.",
+      "attribution": "Matsuo Bashō",
+      "tags": ["grounding", "calming", "wired", "wind"],
+      "source": "Oku no Hosomichi (The Narrow Road to the Interior), 1702, trans. Sam Hamill (2000), p. 3",
+      "evidence_url": "https://en.wikiquote.org/wiki/Matsuo_Bash%C5%8D"
+    },
+    {
+      "id": "s-q-009",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I can live with doubt, and uncertainty, and not knowing. I think it's much more interesting to live not knowing than to have answers which might be wrong.",
+      "attribution": "Richard Feynman",
+      "tags": ["calming", "anxious", "perspective", "void"],
+      "source": "BBC Horizon interview 'The Pleasure of Finding Things Out', 1981 (in No Ordinary Genius, 1994, p. 239)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Richard_Feynman"
+    },
+    {
+      "id": "s-q-010",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I am enough of an artist to draw freely upon my imagination. Imagination is more important than knowledge. Knowledge is limited. Imagination encircles the world.",
+      "attribution": "Albert Einstein",
+      "tags": ["creative", "energizing", "flat", "void"],
+      "source": "Interview with George Sylvester Viereck, 'What Life Means to Einstein', The Saturday Evening Post, 26 October 1929",
+      "evidence_url": "https://en.wikiquote.org/wiki/Albert_Einstein"
+    },
+    {
+      "id": "s-q-011",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "It is good to have an end to journey towards; but it is the journey that matters, in the end.",
+      "attribution": "Ursula K. Le Guin",
+      "tags": ["perspective", "frustrated", "grounding", "wind"],
+      "source": "The Left Hand of Darkness, 1969, ch. 15 'To the Ice', p. 220",
+      "evidence_url": "https://en.wikiquote.org/wiki/Ursula_K._Le_Guin"
+    },
+    {
+      "id": "s-q-012",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "How we spend our days is, of course, how we spend our lives. What we do with this hour, and that one, is what we are doing.",
+      "attribution": "Annie Dillard",
+      "tags": ["focusing", "scattered", "morning", "earth"],
+      "source": "The Writing Life, 1989",
+      "evidence_url": "https://en.wikiquote.org/wiki/Annie_Dillard"
+    },
+    {
+      "id": "s-q-013",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The mountains are calling and I must go.",
+      "attribution": "John Muir",
+      "tags": ["energizing", "flat", "morning", "earth"],
+      "source": "Letter to his sister Sarah Muir Galloway, 3 September 1873 (in W. F. Badè, The Life and Letters of John Muir, 1924, ch. 10)",
+      "evidence_url": "https://en.wikiquote.org/wiki/John_Muir"
+    },
+    {
+      "id": "s-q-014",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Avoiding danger is no safer in the long run than outright exposure. Life is either a daring adventure, or nothing.",
+      "attribution": "Helen Keller",
+      "tags": ["energizing", "anxious", "perspective", "fire"],
+      "source": "The Open Door, 1957",
+      "evidence_url": "https://en.wikiquote.org/wiki/Helen_Keller"
+    },
+    {
+      "id": "s-q-015",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Ours is the commencement of a flying age, and I am happy to have popped into existence at a period so interesting.",
+      "attribution": "Amelia Earhart",
+      "tags": ["energizing", "flat", "morning", "wind"],
+      "source": "20 Hrs., 40 Min., 1928, p. 180",
+      "evidence_url": "https://en.wikiquote.org/wiki/Amelia_Earhart"
+    },
+    {
+      "id": "s-q-016",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The time to worry is three months before a flight. Decide then whether or not the goal is worth the risks involved. If it is, stop worrying.",
+      "attribution": "Amelia Earhart",
+      "tags": ["calming", "anxious", "pre-task", "wind"],
+      "source": "Foreword written for Last Flight (1937), as quoted in Randall Brink, Lost Star, 1995, p. 85",
+      "evidence_url": "https://en.wikiquote.org/wiki/Amelia_Earhart"
+    },
+    {
+      "id": "s-q-017",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The only way of discovering the limits of the possible is to venture a little way past them into the impossible.",
+      "attribution": "Arthur C. Clarke",
+      "tags": ["creative", "energizing", "pre-task", "fire"],
+      "source": "'Hazards of Prophecy: The Failure of Imagination', Profiles of the Future, 1962 (Clarke's Second Law)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Arthur_C._Clarke"
+    },
+    {
+      "id": "s-q-018",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "To awaken quite alone in a strange town, is one of the pleasantest sensations in the world.",
+      "attribution": "Freya Stark",
+      "tags": ["perspective", "flat", "morning", "wind"],
+      "source": "Baghdad Sketches, 1932",
+      "evidence_url": "https://en.wikiquote.org/wiki/Freya_Stark"
+    },
+    {
+      "id": "s-q-019",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "You must do the thing you think you cannot do.",
+      "attribution": "Eleanor Roosevelt",
+      "tags": ["energizing", "anxious", "pre-task", "fire"],
+      "source": "You Learn by Living, 1960, pp. 29-30",
+      "evidence_url": "https://en.wikiquote.org/wiki/Eleanor_Roosevelt"
+    },
+    {
+      "id": "s-q-020",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Because it's there.",
+      "attribution": "George Mallory",
+      "tags": ["energizing", "hype", "flat", "fire"],
+      "source": "On why he wanted to climb Everest, interview in 'Climbing Mount Everest is work for Supermen', The New York Times, 18 March 1923",
+      "evidence_url": "https://en.wikiquote.org/wiki/George_Mallory"
+    },
+    {
+      "id": "s-q-021",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "It is possible to fly without motors, but not without knowledge and skill.",
+      "attribution": "Wilbur Wright",
+      "tags": ["focusing", "pre-task", "grounding", "wind"],
+      "source": "Letter to Octave Chanute, 13 May 1900",
+      "evidence_url": "https://en.wikiquote.org/wiki/Wilbur_Wright"
+    },
+    {
+      "id": "s-q-022",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The surface of the Earth is the shore of the cosmic ocean. On this shore we've learned most of what we know. Recently we've waded a little way out, maybe ankle deep, and the water seems inviting.",
+      "attribution": "Carl Sagan",
+      "tags": ["perspective", "creative", "late-night", "water"],
+      "source": "Cosmos: A Personal Voyage, episode 1 'The Shores of the Cosmic Ocean', 1980 (text as in the 1990 update)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Carl_Sagan"
+    },
+    {
+      "id": "s-q-023",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Hope is definitely not the same thing as optimism. It is not the conviction that something will turn out well, but the certainty that something makes sense, regardless of how it turns out.",
+      "attribution": "Václav Havel",
+      "tags": ["perspective", "sad", "overwhelmed", "void"],
+      "source": "Disturbing the Peace, 1986, ch. 5 'The Politics of Hope' (trans. Paul Wilson, 1990)",
+      "evidence_url": "https://en.wikiquote.org/wiki/V%C3%A1clav_Havel"
+    },
+    {
+      "id": "s-q-024",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "For all that has been — Thanks! To all that shall be — Yes!",
+      "attribution": "Dag Hammarskjöld",
+      "tags": ["perspective", "late-night", "calming", "void"],
+      "source": "Markings (Vägmärken), 1963, entry for 1953, trans. Leif Sjöberg and W. H. Auden (1964)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Dag_Hammarskj%C3%B6ld"
+    },
+    {
+      "id": "s-q-025",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "To see a World in a Grain of Sand / And a Heaven in a Wild Flower, / Hold Infinity in the palm of your hand / And Eternity in an hour.",
+      "attribution": "William Blake",
+      "tags": ["perspective", "calming", "creative", "void"],
+      "source": "'Auguries of Innocence', c. 1803",
+      "evidence_url": "https://en.wikiquote.org/wiki/William_Blake"
+    },
+    {
+      "id": "s-q-026",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "All that is gold does not glitter, / Not all those who wander are lost; / The old that is strong does not wither, / Deep roots are not reached by the frost.",
+      "attribution": "J. R. R. Tolkien",
+      "tags": ["self-compassion", "sad", "grounding", "earth"],
+      "source": "The Fellowship of the Ring, 1954, Book I, ch. 10 'Strider'",
+      "evidence_url": "https://en.wikiquote.org/wiki/The_Fellowship_of_the_Ring"
+    },
+    {
+      "id": "s-q-027",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Live the questions now. Perhaps you will then gradually, without noticing it, live along some distant day into the answer.",
+      "attribution": "Rainer Maria Rilke",
+      "tags": ["calming", "anxious", "late-night", "water"],
+      "source": "Letters to a Young Poet, Letter Four (16 July 1903), trans. M. D. Herter Norton (1934)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Rainer_Maria_Rilke"
+    },
+    {
+      "id": "s-q-028",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Equipped with his five senses, man explores the universe around him and calls the adventure Science.",
+      "attribution": "Edwin Hubble",
+      "tags": ["creative", "energizing", "flat", "void"],
+      "source": "'The Exploration of Space', Harper's Magazine, May 1929, vol. 158, p. 732",
+      "evidence_url": "https://en.wikiquote.org/wiki/Edwin_Hubble"
+    },
+    {
+      "id": "s-q-029",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Never be limited by other people's limited imaginations… If you adopt their attitudes, then the possibility won't exist because you'll have already shut it out…",
+      "attribution": "Mae Jemison",
+      "tags": ["creative", "energizing", "frustrated", "fire"],
+      "source": "Talk at the Annual Biomedical Research Conference for Minority Students, November 2009",
+      "evidence_url": "https://en.wikiquote.org/wiki/Mae_Jemison"
+    },
+    {
+      "id": "s-q-030",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Why I ran at all or with what purpose in mind is beyond my answering, but when I had no specific destination I always ran as fast as I could in the hope of finding one--and I always found one.",
+      "attribution": "Beryl Markham",
+      "tags": ["energizing", "scattered", "wired", "wind"],
+      "source": "West with the Night, 1942, Book 2, ch. 5 'He Was a Good Lion', p. 57",
+      "evidence_url": "https://en.wikiquote.org/wiki/Beryl_Markham"
+    },
+    {
+      "id": "s-q-031",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The history of the human race is a continual struggle from darkness towards light. It is, therefore, to no purpose to discuss the use of knowledge; man wants to know, and when he ceases to do so, he is no longer man.",
+      "attribution": "Fridtjof Nansen",
+      "tags": ["perspective", "flat", "creative", "void"],
+      "source": "'A New Route to the North Pole', The Forum, vol. 11, August 1891, pp. 693-709",
+      "evidence_url": "https://en.wikiquote.org/wiki/Fridtjof_Nansen"
+    },
+    {
+      "id": "s-q-032",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Given ships or sails adapted to the breezes of heaven, there will be those who will not shrink from even that vast expanse.",
+      "attribution": "Johannes Kepler",
+      "tags": ["energizing", "creative", "perspective", "wind"],
+      "source": "Conversation with Galileo's Sidereal Messenger (Dissertatio cum Nuncio Sidereo), 1610, trans. Edward Rosen (1965), p. 39",
+      "evidence_url": "https://en.wikiquote.org/wiki/Johannes_Kepler"
+    },
+    {
+      "id": "s-q-033",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "From birth, man carries the weight of gravity on his shoulders. He is bolted to earth. But man has only to sink beneath the surface and he is free.",
+      "attribution": "Jacques-Yves Cousteau",
+      "tags": ["calming", "overwhelmed", "perspective", "water"],
+      "source": "Time magazine, 28 March 1960",
+      "evidence_url": "https://en.wikiquote.org/wiki/Jacques-Yves_Cousteau"
+    },
+    {
+      "id": "s-q-034",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "A rock pile ceases to be a rock pile the moment a single man contemplates it, bearing within him the image of a cathedral.",
+      "attribution": "Antoine de Saint-Exupéry",
+      "tags": ["creative", "focusing", "pre-task", "earth"],
+      "source": "Pilote de guerre (Flight to Arras), 1942, trans. Lewis Galantière (1942)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Antoine_de_Saint-Exup%C3%A9ry"
+    },
+    {
+      "id": "s-q-035",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "In the depths of winter, I finally learned that within me there lay an invincible summer.",
+      "attribution": "Albert Camus",
+      "tags": ["self-compassion", "sad", "late-night", "fire"],
+      "source": "'Return to Tipasa', 1952 (in L'Été, 1954), trans. Ellen Conroy Kennedy, Lyrical and Critical Essays (1968), p. 169",
+      "evidence_url": "https://en.wikiquote.org/wiki/Albert_Camus"
+    },
+    {
+      "id": "s-q-036",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "If you find a book you really want to read but it hasn't been written yet, then you must write it.",
+      "attribution": "Toni Morrison",
+      "tags": ["creative", "energizing", "frustrated", "fire"],
+      "source": "Talk at the Ohio Arts Council annual meeting, Cincinnati, September 1981 (reported in The Cincinnati Enquirer, 27 September 1981)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Toni_Morrison"
+    },
+    {
+      "id": "s-q-037",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I think we're going to the moon because it's in the nature of the human being to face challenges.",
+      "attribution": "Neil Armstrong",
+      "tags": ["energizing", "perspective", "pre-task", "void"],
+      "source": "Apollo 11 pre-flight press conference, 1969 (quoted in Norman Mailer, Of a Fire on the Moon, 1970)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Neil_Armstrong"
+    },
+    {
+      "id": "s-q-038",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Pilots take no special joy in walking: pilots like flying.",
+      "attribution": "Neil Armstrong",
+      "tags": ["energizing", "flat", "wired", "wind"],
+      "source": "On his moonwalk, as quoted in Francis French and Colin Burgess, In the Shadow of the Moon, 2007",
+      "evidence_url": "https://en.wikiquote.org/wiki/Neil_Armstrong"
+    },
+    {
+      "id": "s-q-039",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "In breaking the two-hour barrier, I want to open minds to think that no human is limited.",
+      "attribution": "Eliud Kipchoge",
+      "tags": ["energizing", "hype", "pre-task", "fire"],
+      "source": "After the INEOS 1:59 Challenge, Vienna, 12 October 2019 (reported by CNN the same day)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Eliud_Kipchoge"
+    },
+    {
+      "id": "s-q-040",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I am among those who think that science has great beauty. A scientist in his laboratory is not only a technician: he is also a child placed before natural phenomena which impress him like a fairy tale.",
+      "attribution": "Marie Curie",
+      "tags": ["creative", "flat", "energizing", "void"],
+      "source": "As quoted in Eve Curie, Madame Curie: A Biography, 1937, trans. Vincent Sheean, p. 341",
+      "evidence_url": "https://en.wikiquote.org/wiki/Marie_Curie"
+    },
+    {
+      "id": "s-q-041",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The greatest remedy for anger is delay: beg anger to grant you this at the first, not in order that it may pardon the offence, but that it may form a right judgment about it: if it delays, it will come to an end.",
+      "attribution": "Seneca",
+      "tags": ["frustrated", "calming", "post-conflict", "water"],
+      "source": "On Anger (De Ira), c. 45 AD, Book II, ch. 29; tr. Aubrey Stewart (1900)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/64576/pg64576.txt"
+    },
+    {
+      "id": "s-q-042",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "If any one is angry with you, meet his anger by returning benefits for it: a quarrel which is only taken up on one side falls to the ground: it takes two men to fight.",
+      "attribution": "Seneca",
+      "tags": ["frustrated", "calming", "post-conflict", "water"],
+      "source": "On Anger (De Ira), c. 45 AD, Book II, ch. 34; tr. Aubrey Stewart (1900)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/64576/pg64576.txt"
+    },
+    {
+      "id": "s-q-043",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "We ought not to fly into a rage even when the injury appears to be open and distinct: for some false things bear the semblance of truth. We should always allow some time to elapse, for time discloses the truth.",
+      "attribution": "Seneca",
+      "tags": ["wired", "frustrated", "perspective", "wind"],
+      "source": "On Anger (De Ira), c. 45 AD, Book II, ch. 22; tr. Aubrey Stewart (1900)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/64576/pg64576.txt"
+    },
+    {
+      "id": "s-q-044",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "He who has hurt you must be either stronger or weaker than yourself. If he be weaker, spare him: if he be stronger, spare yourself.",
+      "attribution": "Seneca",
+      "tags": ["frustrated", "perspective", "post-conflict", "earth"],
+      "source": "On Anger (De Ira), c. 45 AD, Book III, ch. 5; tr. Aubrey Stewart (1900)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/64576/pg64576.txt"
+    },
+    {
+      "id": "s-q-045",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "With the badness of men? Recall to thy mind this conclusion, that rational animals exist for one another, and that to endure is a part of justice, and that men do wrong involuntarily",
+      "attribution": "Marcus Aurelius",
+      "tags": ["frustrated", "perspective", "earth"],
+      "source": "Meditations, c. 170-180 AD, Book IV, 3; tr. George Long (1862)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/15877/pg15877.txt"
+    },
+    {
+      "id": "s-q-046",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "When thou art offended at any man's fault, forthwith turn to thyself and reflect in what like manner thou dost err thyself",
+      "attribution": "Marcus Aurelius",
+      "tags": ["frustrated", "perspective", "post-conflict", "wind"],
+      "source": "Meditations, c. 170-180 AD, Book X, 30; tr. George Long (1862)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/15877/pg15877.txt"
+    },
+    {
+      "id": "s-q-047",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The only thing that isn't worthless: to live this life out truthfully and rightly. And be patient with those who don't.",
+      "attribution": "Marcus Aurelius",
+      "tags": ["frustrated", "grounding", "morning", "earth"],
+      "source": "Meditations, c. 170-180 AD, Book VI, 47; tr. Gregory Hays (Modern Library, 2002)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Marcus_Aurelius"
+    },
+    {
+      "id": "s-q-048",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "If then you wish not to be of an angry temper, do not feed the habit: throw nothing on it which will increase it: at first keep quiet, and count the days on which you have not been angry.",
+      "attribution": "Epictetus",
+      "tags": ["frustrated", "focusing", "morning", "fire"],
+      "source": "Discourses, c. 108 AD, Book II, ch. 18; tr. George Long (1877)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt"
+    },
+    {
+      "id": "s-q-049",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "If anyone tells you that a certain person speaks ill of you, do not make excuses about what is said of you, but answer: “He was ignorant of my other faults, else he would not have mentioned these alone.”",
+      "attribution": "Epictetus",
+      "tags": ["frustrated", "perspective", "post-conflict", "wind"],
+      "source": "Enchiridion, c. 125 AD, ch. 33; tr. Thomas Wentworth Higginson (1865)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt"
+    },
+    {
+      "id": "s-q-050",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Everything has two handles: one by which it may be borne, another by which it cannot.",
+      "attribution": "Epictetus",
+      "tags": ["frustrated", "overwhelmed", "perspective", "earth"],
+      "source": "Enchiridion, c. 125 AD, ch. 43; tr. Thomas Wentworth Higginson (1865)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt"
+    },
+    {
+      "id": "s-q-051",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Who can (make) the muddy water (clear)? Let it be still, and it will gradually become clear.",
+      "attribution": "Laozi",
+      "tags": ["wired", "scattered", "calming", "void"],
+      "source": "Tao Te Ching, ch. 15; tr. James Legge (1891)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/216/pg216.txt"
+    },
+    {
+      "id": "s-q-052",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "He who in (Tao's) wars has skill / Assumes no martial port; / He who fights with most good will / To rage makes no resort.",
+      "attribution": "Laozi",
+      "tags": ["frustrated", "calming", "pre-task", "water"],
+      "source": "Tao Te Ching, ch. 68; tr. James Legge (1891)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/216/pg216.txt"
+    },
+    {
+      "id": "s-q-053",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Is he not a man of complete virtue, who feels no discomposure though men may take no note of him?",
+      "attribution": "Confucius",
+      "tags": ["flat", "self-compassion", "grounding", "earth"],
+      "source": "Analects, Book I, ch. 1; tr. James Legge (1861)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/4094/pg4094.txt"
+    },
+    {
+      "id": "s-q-054",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Do not be desirous to have things done quickly; do not look at small advantages. Desire to have things done quickly prevents their being done thoroughly.",
+      "attribution": "Confucius",
+      "tags": ["wired", "focusing", "pre-task", "earth"],
+      "source": "Analects, Book XIII, ch. 17; tr. James Legge (1861)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/4094/pg4094.txt"
+    },
+    {
+      "id": "s-q-055",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Anger may in time change to gladness; vexation may be succeeded by content.",
+      "attribution": "Sun Tzu",
+      "tags": ["frustrated", "perspective", "post-conflict", "fire"],
+      "source": "The Art of War, ch. XII (The Attack by Fire), §20; tr. Lionel Giles (1910)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/132/pg132.txt"
+    },
+    {
+      "id": "s-q-056",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "When your opponent is hurrying recklessly, you must act contrarily and keep calm. You must not be influenced by the opponent. Train diligently to attain this spirit.",
+      "attribution": "Miyamoto Musashi",
+      "tags": ["wired", "calming", "pre-task", "wind"],
+      "source": "The Book of Five Rings (Go Rin No Sho), 1645, The Wind Book; tr. Victor Harris (1974)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Miyamoto_Musashi"
+    },
+    {
+      "id": "s-q-057",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Both in fighting and in everyday life you should be determined though calm. Meet the situation without tenseness yet not recklessly, your spirit settled yet unbiased.",
+      "attribution": "Miyamoto Musashi",
+      "tags": ["anxious", "grounding", "pre-task", "water"],
+      "source": "The Book of Five Rings (Go Rin No Sho), 1645, The Water Book; tr. Victor Harris (1974)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Miyamoto_Musashi"
+    },
+    {
+      "id": "s-q-058",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "But believe me, my dear boy, there is nothing stronger than those two: patience and time, they will do it all.",
+      "attribution": "Leo Tolstoy",
+      "tags": ["overwhelmed", "perspective", "grounding", "earth"],
+      "source": "War and Peace, 1869, Book Ten, ch. XVI (Kutuzov to Prince Andrew); tr. Louise and Aylmer Maude",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt"
+    },
+    {
+      "id": "s-q-059",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "He knew that an apple should not be plucked while it is green. It will fall of itself when ripe, but if picked unripe the apple is spoiled, the tree is harmed, and your teeth are set on edge.",
+      "attribution": "Leo Tolstoy",
+      "tags": ["wired", "calming", "perspective", "earth"],
+      "source": "War and Peace, 1869, Book Thirteen, ch. XVII (of Kutuzov); tr. Louise and Aylmer Maude",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt"
+    },
+    {
+      "id": "s-q-060",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I am angry nearly every day of my life, Jo, but I have learned not to show it, and I still hope to learn not to feel it, though it may take me another forty years to do so.",
+      "attribution": "Louisa May Alcott",
+      "tags": ["frustrated", "self-compassion", "post-conflict", "fire"],
+      "source": "Little Women, 1868, ch. 8 (\"Jo Meets Apollyon\"), Marmee to Jo",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/514/pg514.txt"
+    },
+    {
+      "id": "s-q-061",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Life appears to me too short to be spent in nursing animosity or registering wrongs.",
+      "attribution": "Charlotte Brontë",
+      "tags": ["frustrated", "perspective", "post-conflict", "void"],
+      "source": "Jane Eyre, 1847, ch. 6 (Helen Burns to Jane)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/1260/pg1260.txt"
+    },
+    {
+      "id": "s-q-062",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "What do we live for, if it is not to make life less difficult to each other?",
+      "attribution": "George Eliot",
+      "tags": ["frustrated", "perspective", "wind"],
+      "source": "Middlemarch, 1871-72, ch. 72 (Dorothea)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/145/pg145.txt"
+    },
+    {
+      "id": "s-q-063",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Think only of the past as its remembrance gives you pleasure.",
+      "attribution": "Jane Austen",
+      "tags": ["sad", "self-compassion", "post-conflict", "void"],
+      "source": "Pride and Prejudice, 1813, ch. 58 (Elizabeth to Darcy)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt"
+    },
+    {
+      "id": "s-q-064",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I was angry with my friend: / I told my wrath, my wrath did end. / I was angry with my foe: / I told it not, my wrath did grow.",
+      "attribution": "William Blake",
+      "tags": ["frustrated", "perspective", "post-conflict", "fire"],
+      "source": "\"A Poison Tree\", Songs of Experience, 1794",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/1934/pg1934.txt"
+    },
+    {
+      "id": "s-q-065",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "If you can keep your head when all about you / Are losing theirs and blaming it on you; / If you can trust yourself when all men doubt you, / But make allowance for their doubting too;",
+      "attribution": "Rudyard Kipling",
+      "tags": ["overwhelmed", "grounding", "pre-task", "earth"],
+      "source": "\"If—\", Rewards and Fairies, 1910",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/556/pg556.txt"
+    },
+    {
+      "id": "s-q-066",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "If you can wait and not be tired by waiting, / Or being lied about, don't deal in lies, / Or being hated, don't give way to hating,",
+      "attribution": "Rudyard Kipling",
+      "tags": ["frustrated", "grounding", "post-conflict", "water"],
+      "source": "\"If—\", Rewards and Fairies, 1910",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/556/pg556.txt"
+    },
+    {
+      "id": "s-q-067",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "If we could read the secret history of our enemies, we should find in each man's life sorrow and suffering enough to disarm all hostility.",
+      "attribution": "Henry Wadsworth Longfellow",
+      "tags": ["frustrated", "perspective", "post-conflict", "wind"],
+      "source": "Drift-Wood, 1857, \"Table-Talk\"",
+      "evidence_url": "https://quoteinvestigator.com/2019/08/19/secret-history/"
+    },
+    {
+      "id": "s-q-068",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Let what will be said or done, preserve your sang-froid immovably, and to every obstacle, oppose patience, perseverance, and soothing language.",
+      "attribution": "Thomas Jefferson",
+      "tags": ["wired", "frustrated", "calming", "pre-task", "water"],
+      "source": "Letter to William Short, 18 March 1792",
+      "evidence_url": "https://en.wikiquote.org/wiki/Thomas_Jefferson"
+    },
+    {
+      "id": "s-q-069",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Delay is preferable to error.",
+      "attribution": "Thomas Jefferson",
+      "tags": ["wired", "focusing", "pre-task", "earth"],
+      "source": "Letter to George Washington, 16 May 1792",
+      "evidence_url": "https://en.wikiquote.org/wiki/Thomas_Jefferson"
+    },
+    {
+      "id": "s-q-070",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "When angry, count four; when very angry, swear.",
+      "attribution": "Mark Twain",
+      "tags": ["frustrated", "perspective", "fire"],
+      "source": "Pudd'nhead Wilson, 1894, ch. 10 epigraph (\"Pudd'nhead Wilson's Calendar\")",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/102/pg102.txt"
+    },
+    {
+      "id": "s-q-071",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I would permit no man, no matter what his colour might be, to narrow and degrade my soul by making me hate him.",
+      "attribution": "Booker T. Washington",
+      "tags": ["frustrated", "grounding", "post-conflict", "fire"],
+      "source": "Up from Slavery, 1901, ch. XI",
+      "evidence_url": "https://en.wikiquote.org/wiki/Booker_T._Washington"
+    },
+    {
+      "id": "s-q-072",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Darkness cannot drive out darkness: only light can do that. Hate cannot drive out hate: only love can do that.",
+      "attribution": "Martin Luther King Jr.",
+      "tags": ["frustrated", "perspective", "post-conflict", "fire"],
+      "source": "Where Do We Go from Here: Chaos or Community?, 1967, p. 62",
+      "evidence_url": "https://en.wikiquote.org/wiki/Martin_Luther_King_Jr."
+    },
+    {
+      "id": "s-q-073",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I imagine that one of the reasons people cling to their hates so stubbornly is because they sense, once hate is gone, that they will be forced to deal with pain.",
+      "attribution": "James Baldwin",
+      "tags": ["sad", "frustrated", "perspective", "void"],
+      "source": "\"Notes of a Native Son\", Harper's, November 1955; collected in Notes of a Native Son (1955)",
+      "evidence_url": "https://en.wikiquote.org/wiki/James_Baldwin"
+    },
+    {
+      "id": "s-q-074",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "When you feel anger arising, remember to return to your breathing and follow it. The other person may see that you are practicing, and she may even apologize.",
+      "attribution": "Thich Nhat Hanh",
+      "tags": ["frustrated", "calming", "post-conflict", "water"],
+      "source": "Teachings on Love, 1997 (Full Circle edition, 2005)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Th%C3%ADch_Nh%E1%BA%A5t_H%E1%BA%A1nh"
+    },
+    {
+      "id": "s-q-075",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "When you become agitated, you do not have to do or say anything.",
+      "attribution": "Thich Nhat Hanh",
+      "tags": ["wired", "frustrated", "calming", "void"],
+      "source": "Being Peace, 1987",
+      "evidence_url": "https://en.wikiquote.org/wiki/Th%C3%ADch_Nh%E1%BA%A5t_H%E1%BA%A1nh"
+    },
+    {
+      "id": "s-q-076",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Every day, at the moment when things get edgy, we can just ask ourselves, “Am I going to practice peace, or am I going to war?”",
+      "attribution": "Pema Chödrön",
+      "tags": ["wired", "frustrated", "focusing", "morning", "wind"],
+      "source": "When Things Fall Apart: Heart Advice for Difficult Times, 1997",
+      "evidence_url": "https://en.wikiquote.org/wiki/Pema_Ch%C3%B6dr%C3%B6n"
+    },
+    {
+      "id": "s-q-077",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "This is a standard meditation instruction that you can embody in the entirety of your life: do not act out and do not repress. See what happens if you don't do either of those things.",
+      "attribution": "Pema Chödrön",
+      "tags": ["frustrated", "anxious", "calming", "void"],
+      "source": "How to Meditate: A Practical Guide to Making Friends with Your Mind, 2008",
+      "evidence_url": "https://en.wikiquote.org/wiki/Pema_Ch%C3%B6dr%C3%B6n"
+    },
+    {
+      "id": "s-q-078",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The absence of hatred in no way implies the absence of moral indignation.",
+      "attribution": "Etty Hillesum",
+      "tags": ["frustrated", "perspective", "fire"],
+      "source": "Diary, January 1943, in Etty: The Letters and Diaries of Etty Hillesum 1941-1943 (2002), p. 590; tr. Arnold J. Pomerans",
+      "evidence_url": "https://en.wikiquote.org/wiki/Etty_Hillesum"
+    },
+    {
+      "id": "s-q-079",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The capacity to give one's attention to a sufferer is a very rare and difficult thing; it is almost a miracle; it is a miracle.",
+      "attribution": "Simone Weil",
+      "tags": ["scattered", "focusing", "perspective", "wind"],
+      "source": "\"Reflections on the Right Use of School Studies\", in Waiting on God, 1950 (English 1951); tr. Emma Craufurd",
+      "evidence_url": "https://en.wikiquote.org/wiki/Simone_Weil"
+    },
+    {
+      "id": "s-q-080",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Little by little we human beings are confronted with situations that give us more and more clues that we aren't perfect.",
+      "attribution": "Fred Rogers",
+      "tags": ["sad", "self-compassion", "late-night", "void"],
+      "source": "Mister Rogers' Neighborhood, \"Thoughts for All Ages\" (PBS Kids)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Fred_Rogers"
+    },
+    {
+      "id": "s-q-081",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "You know more than you think you do.",
+      "attribution": "Benjamin Spock",
+      "tags": ["anxious", "self-compassion", "grounding", "earth"],
+      "source": "The Common Sense Book of Baby and Child Care, 1946, opening line (under \"Trust Yourself\")",
+      "evidence_url": "https://en.wikiquote.org/wiki/Benjamin_Spock"
+    },
+    {
+      "id": "s-q-082",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Young people need models, not critics.",
+      "attribution": "John Wooden",
+      "tags": ["frustrated", "perspective", "post-conflict", "earth"],
+      "source": "They Call Me Coach, 1972 (with Jack Tobin)",
+      "evidence_url": "https://en.wikiquote.org/wiki/John_Wooden"
+    },
+    {
+      "id": "s-q-083",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I have come to a frightening conclusion. I am the decisive element in the classroom. It is my personal approach that creates the climate. It is my daily mood that makes the weather.",
+      "attribution": "Haim Ginott",
+      "tags": ["frustrated", "focusing", "morning", "fire"],
+      "source": "Teacher and Child: A Book for Parents and Teachers (Macmillan, 1972)",
+      "evidence_url": "https://en.wikiquote.org/wiki/Haim_Ginott"
+    },
+    {
+      "id": "s-q-084",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "In the morning when thou risest unwillingly, let this thought be present: I am rising to the work of a human being.",
+      "attribution": "Marcus Aurelius",
+      "tags": ["flat", "energizing", "morning", "fire"],
+      "source": "Meditations, c. 170-180, tr. George Long (1862), Book V.1",
+      "evidence_url": "https://www.gutenberg.org/ebooks/15877"
+    },
+    {
+      "id": "s-q-085",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Do not disturb thyself by thinking of the whole of thy life.",
+      "attribution": "Marcus Aurelius",
+      "tags": ["overwhelmed", "grounding", "earth"],
+      "source": "Meditations, c. 170-180, tr. George Long (1862), Book VIII.36",
+      "evidence_url": "https://www.gutenberg.org/ebooks/15877"
+    },
+    {
+      "id": "s-q-086",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Constantly then give to thyself this retreat, and renew thyself; and let thy principles be brief and fundamental.",
+      "attribution": "Marcus Aurelius",
+      "tags": ["scattered", "calming", "late-night", "void"],
+      "source": "Meditations, c. 170-180, tr. George Long (1862), Book IV.3",
+      "evidence_url": "https://www.gutenberg.org/ebooks/15877"
+    },
+    {
+      "id": "s-q-087",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Be not ashamed to be helped; for it is thy business to do thy duty like a soldier in the assault on a town.",
+      "attribution": "Marcus Aurelius",
+      "tags": ["overwhelmed", "self-compassion", "earth"],
+      "source": "Meditations, c. 170-180, tr. George Long (1862), Book VII.7",
+      "evidence_url": "https://www.gutenberg.org/ebooks/15877"
+    },
+    {
+      "id": "s-q-088",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "If a thing is difficult to be accomplished by thyself, do not think that it is impossible for man.",
+      "attribution": "Marcus Aurelius",
+      "tags": ["frustrated", "energizing", "pre-task", "fire"],
+      "source": "Meditations, c. 170-180, tr. George Long (1862), Book VI.19",
+      "evidence_url": "https://www.gutenberg.org/ebooks/15877"
+    },
+    {
+      "id": "s-q-089",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Men's minds ought to have relaxation: they rise up better and more vigorous after rest.",
+      "attribution": "Seneca",
+      "tags": ["wired", "self-compassion", "late-night", "water"],
+      "source": "Of Peace of Mind (De Tranquillitate Animi), c. 49-62, tr. Aubrey Stewart (1889), ch. XVII",
+      "evidence_url": "https://www.gutenberg.org/ebooks/64576"
+    },
+    {
+      "id": "s-q-090",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "In every station of life you will find amusements, relaxations, and enjoyments; that is, provided you be willing to make light of evils rather than to hate them.",
+      "attribution": "Seneca",
+      "tags": ["frustrated", "perspective", "wind"],
+      "source": "Of Peace of Mind (De Tranquillitate Animi), c. 49-62, tr. Aubrey Stewart (1889), ch. X",
+      "evidence_url": "https://www.gutenberg.org/ebooks/64576"
+    },
+    {
+      "id": "s-q-091",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Life is long enough, if you know how to use it.",
+      "attribution": "Seneca",
+      "tags": ["scattered", "focusing", "morning", "fire"],
+      "source": "Of the Shortness of Life (De Brevitate Vitae), c. 49, tr. Aubrey Stewart (1889), ch. II",
+      "evidence_url": "https://www.gutenberg.org/ebooks/64576"
+    },
+    {
+      "id": "s-q-092",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Morning is when I am awake and there is a dawn in me.",
+      "attribution": "Henry David Thoreau",
+      "tags": ["flat", "energizing", "morning", "fire"],
+      "source": "Walden, 1854, ch. 2 'Where I Lived, and What I Lived For'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/205"
+    },
+    {
+      "id": "s-q-093",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I know of no more encouraging fact than the unquestionable ability of man to elevate his life by a conscious endeavor.",
+      "attribution": "Henry David Thoreau",
+      "tags": ["sad", "perspective", "pre-task", "fire"],
+      "source": "Walden, 1854, ch. 2 'Where I Lived, and What I Lived For'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/205"
+    },
+    {
+      "id": "s-q-094",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Love your life, poor as it is.",
+      "attribution": "Henry David Thoreau",
+      "tags": ["sad", "self-compassion", "earth"],
+      "source": "Walden, 1854, ch. 18 'Conclusion'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/205"
+    },
+    {
+      "id": "s-q-095",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Nothing can bring you peace but yourself.",
+      "attribution": "Ralph Waldo Emerson",
+      "tags": ["anxious", "grounding", "earth"],
+      "source": "Essays: First Series, 1841, 'Self-Reliance'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/2944"
+    },
+    {
+      "id": "s-q-096",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Do your work, and you shall reinforce yourself.",
+      "attribution": "Ralph Waldo Emerson",
+      "tags": ["flat", "energizing", "pre-task", "fire"],
+      "source": "Essays: First Series, 1841, 'Self-Reliance'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/2944"
+    },
+    {
+      "id": "s-q-097",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Nothing great was ever achieved without enthusiasm.",
+      "attribution": "Ralph Waldo Emerson",
+      "tags": ["hype", "energizing", "fire"],
+      "source": "Essays: First Series, 1841, 'Circles'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/2944"
+    },
+    {
+      "id": "s-q-098",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Keep the faculty of effort alive in you by a little gratuitous exercise every day.",
+      "attribution": "William James",
+      "tags": ["flat", "energizing", "morning", "fire"],
+      "source": "Talks to Teachers on Psychology, 1899, ch. VIII 'The Laws of Habit'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/16287"
+    },
+    {
+      "id": "s-q-099",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Unclamp, in a word, your intellectual and practical machinery, and let it run free; and the service it will do you will be twice as good.",
+      "attribution": "William James",
+      "tags": ["wired", "calming", "pre-task", "wind"],
+      "source": "Talks to Students, 'The Gospel of Relaxation', 1899",
+      "evidence_url": "https://www.gutenberg.org/ebooks/16287"
+    },
+    {
+      "id": "s-q-100",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The sovereign voluntary path to cheerfulness, if our spontaneous cheerfulness be lost, is to sit up cheerfully, to look round cheerfully, and to act and speak as if cheerfulness were already there.",
+      "attribution": "William James",
+      "tags": ["flat", "energizing", "fire"],
+      "source": "Talks to Students, 'The Gospel of Relaxation', 1899",
+      "evidence_url": "https://www.gutenberg.org/ebooks/16287"
+    },
+    {
+      "id": "s-q-101",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I loafe and invite my soul, I lean and loafe at my ease observing a spear of summer grass.",
+      "attribution": "Walt Whitman",
+      "tags": ["wired", "calming", "late-night", "void"],
+      "source": "Leaves of Grass, 1891-92 ed., 'Song of Myself' section 1",
+      "evidence_url": "https://www.gutenberg.org/ebooks/1322"
+    },
+    {
+      "id": "s-q-102",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I exist as I am, that is enough.",
+      "attribution": "Walt Whitman",
+      "tags": ["sad", "self-compassion", "earth"],
+      "source": "Leaves of Grass, 1891-92 ed., 'Song of Myself' section 20",
+      "evidence_url": "https://www.gutenberg.org/ebooks/1322"
+    },
+    {
+      "id": "s-q-103",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Apprehension, uncertainty, waiting, expectation, fear of surprise, do a patient more harm than any exertion.",
+      "attribution": "Florence Nightingale",
+      "tags": ["anxious", "perspective", "pre-task", "wind"],
+      "source": "Notes on Nursing, 1859, ch. III 'Petty Management'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/12439"
+    },
+    {
+      "id": "s-q-104",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Though but one basketful is thrown at a time, the advancing with it is my own going forward.",
+      "attribution": "Confucius",
+      "tags": ["flat", "grounding", "pre-task", "earth"],
+      "source": "Analects, tr. James Legge (1861), Book IX ch. 18",
+      "evidence_url": "https://www.gutenberg.org/ebooks/4094"
+    },
+    {
+      "id": "s-q-105",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "With coarse rice to eat, with water to drink, and my bended arm for a pillow; I have still joy in the midst of these things.",
+      "attribution": "Confucius",
+      "tags": ["sad", "perspective", "late-night", "water"],
+      "source": "Analects, tr. James Legge (1861), Book VII ch. 15",
+      "evidence_url": "https://www.gutenberg.org/ebooks/4094"
+    },
+    {
+      "id": "s-q-106",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "When I dance, I dance; when I sleep, I sleep.",
+      "attribution": "Michel de Montaigne",
+      "tags": ["scattered", "focusing", "void"],
+      "source": "Essays, 1580-88, tr. Charles Cotton, Book III ch. 13 'Of Experience'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/3600"
+    },
+    {
+      "id": "s-q-107",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I care for myself. The more solitary, the more friendless, the more unsustained I am, the more I will respect myself.",
+      "attribution": "Charlotte Brontë",
+      "tags": ["sad", "self-compassion", "post-conflict", "earth"],
+      "source": "Jane Eyre, 1847, ch. 27",
+      "evidence_url": "https://www.gutenberg.org/ebooks/1260"
+    },
+    {
+      "id": "s-q-108",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Extreme busyness, whether at school or college, kirk or market, is a symptom of deficient vitality.",
+      "attribution": "Robert Louis Stevenson",
+      "tags": ["wired", "self-compassion", "wind"],
+      "source": "Virginibus Puerisque, 1881, 'An Apology for Idlers'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/386"
+    },
+    {
+      "id": "s-q-109",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "To travel hopefully is a better thing than to arrive, and the true success is to labour.",
+      "attribution": "Robert Louis Stevenson",
+      "tags": ["frustrated", "perspective", "wind"],
+      "source": "Virginibus Puerisque, 1881, 'El Dorado'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/386"
+    },
+    {
+      "id": "s-q-110",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Resolve to perform what you ought; perform without fail what you resolve.",
+      "attribution": "Benjamin Franklin",
+      "tags": ["scattered", "focusing", "morning", "fire"],
+      "source": "Autobiography, written 1771-90, the thirteen virtues: 4. Resolution",
+      "evidence_url": "https://www.gutenberg.org/ebooks/20203"
+    },
+    {
+      "id": "s-q-111",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Nothing great is produced suddenly, since not even the grape or the fig is.",
+      "attribution": "Epictetus",
+      "tags": ["frustrated", "perspective", "earth"],
+      "source": "Discourses, c. 108, tr. George Long (1877), Book I ch. 15 'What Philosophy Promises'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/10661"
+    },
+    {
+      "id": "s-q-112",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Every habit and faculty is maintained and increased by the corresponding actions: the habit of walking by walking, the habit of running by running.",
+      "attribution": "Epictetus",
+      "tags": ["flat", "energizing", "pre-task", "fire"],
+      "source": "Discourses, c. 108, tr. George Long (1877), Book II ch. 18 'How We Should Struggle Against Appearances'",
+      "evidence_url": "https://www.gutenberg.org/ebooks/10661"
+    },
+    {
+      "id": "s-q-113",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Great works are performed not by strength, but perseverance; yonder palace was raised by single stones.",
+      "attribution": "Samuel Johnson",
+      "tags": ["overwhelmed", "grounding", "earth"],
+      "source": "Rasselas, 1759, ch. XIII",
+      "evidence_url": "https://www.gutenberg.org/ebooks/652"
+    },
+    {
+      "id": "s-q-114",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "A man should learn to detect and watch that gleam of light which flashes across his mind from within, more than the lustre of the firmament of bards and sages.",
+      "attribution": "Ralph Waldo Emerson",
+      "tags": ["creative", "flat", "perspective", "void"],
+      "source": "Essays: First Series, 1841, Self-Reliance",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt"
+    },
+    {
+      "id": "s-q-115",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Insist on yourself; never imitate.",
+      "attribution": "Ralph Waldo Emerson",
+      "tags": ["creative", "focusing", "pre-task", "earth"],
+      "source": "Essays: First Series, 1841, Self-Reliance",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt"
+    },
+    {
+      "id": "s-q-116",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Trust thyself: every heart vibrates to that iron string.",
+      "attribution": "Ralph Waldo Emerson",
+      "tags": ["creative", "anxious", "self-compassion", "earth"],
+      "source": "Essays: First Series, 1841, Self-Reliance",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt"
+    },
+    {
+      "id": "s-q-117",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "People wish to be settled; only as far as they are unsettled is there any hope for them.",
+      "attribution": "Ralph Waldo Emerson",
+      "tags": ["creative", "frustrated", "perspective", "wind"],
+      "source": "Essays: First Series, 1841, Circles",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt"
+    },
+    {
+      "id": "s-q-118",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "By doing his own work he unfolds himself.",
+      "attribution": "Ralph Waldo Emerson",
+      "tags": ["creative", "scattered", "grounding", "earth"],
+      "source": "Essays: First Series, 1841, Spiritual Laws",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt"
+    },
+    {
+      "id": "s-q-119",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Doubt not, O poet, but persist. Say 'It is in me, and shall out.'",
+      "attribution": "Ralph Waldo Emerson",
+      "tags": ["creative", "flat", "hype", "pre-task", "fire"],
+      "source": "Essays: Second Series, 1844, The Poet",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/2945/pg2945.txt"
+    },
+    {
+      "id": "s-q-120",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The sun shines to-day also. There is more wool and flax in the fields. There are new lands, new men, new thoughts.",
+      "attribution": "Ralph Waldo Emerson",
+      "tags": ["creative", "flat", "energizing", "morning", "wind"],
+      "source": "Nature, 1836, Introduction",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/29433/pg29433.txt"
+    },
+    {
+      "id": "s-q-121",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "If one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours.",
+      "attribution": "Henry David Thoreau",
+      "tags": ["creative", "sad", "energizing", "fire"],
+      "source": "Walden, 1854, Conclusion",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/205/pg205.txt"
+    },
+    {
+      "id": "s-q-122",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "We must learn to reawaken and keep ourselves awake, not by mechanical aids, but by an infinite expectation of the dawn.",
+      "attribution": "Henry David Thoreau",
+      "tags": ["creative", "flat", "morning", "perspective", "wind"],
+      "source": "Walden, 1854, Where I Lived, and What I Lived For",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/205/pg205.txt"
+    },
+    {
+      "id": "s-q-123",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The morning, which is the most memorable season of the day, is the awakening hour.",
+      "attribution": "Henry David Thoreau",
+      "tags": ["creative", "morning", "focusing", "earth"],
+      "source": "Walden, 1854, Where I Lived, and What I Lived For",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/205/pg205.txt"
+    },
+    {
+      "id": "s-q-124",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Afoot and light-hearted I take to the open road, / Healthy, free, the world before me, / The long brown path before me leading wherever I choose.",
+      "attribution": "Walt Whitman",
+      "tags": ["creative", "energizing", "morning", "wind"],
+      "source": "Leaves of Grass (1891-92 ed.), Song of the Open Road (first published 1856)",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/1322/pg1322.txt"
+    },
+    {
+      "id": "s-q-125",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The brain is wider than the sky, / For, put them side by side, / The one the other will include / With ease, and you beside.",
+      "attribution": "Emily Dickinson",
+      "tags": ["creative", "overwhelmed", "perspective", "void"],
+      "source": "Poems, Third Series, 1896, The Brain",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/12242/pg12242.txt"
+    },
+    {
+      "id": "s-q-126",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "What is now proved was once only imagined.",
+      "attribution": "William Blake",
+      "tags": ["creative", "frustrated", "hype", "fire"],
+      "source": "The Marriage of Heaven and Hell, c. 1790, Proverbs of Hell",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/45315/pg45315.txt"
+    },
+    {
+      "id": "s-q-127",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The cistern contains, the fountain overflows.",
+      "attribution": "William Blake",
+      "tags": ["creative", "flat", "energizing", "water"],
+      "source": "The Marriage of Heaven and Hell, c. 1790, Proverbs of Hell",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/45315/pg45315.txt"
+    },
+    {
+      "id": "s-q-128",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Improvement makes straight roads, but the crooked roads without Improvement are roads of Genius.",
+      "attribution": "William Blake",
+      "tags": ["creative", "frustrated", "self-compassion", "wind"],
+      "source": "The Marriage of Heaven and Hell, c. 1790, Proverbs of Hell",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/45315/pg45315.txt"
+    },
+    {
+      "id": "s-q-129",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "I am certain of nothing but of the holiness of the Heart's affections, and the truth of Imagination.",
+      "attribution": "John Keats",
+      "tags": ["creative", "anxious", "grounding", "earth"],
+      "source": "Letters of John Keats to His Family and Friends, ed. Sidney Colvin, 1891, to Benjamin Bailey, 22 November 1817",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/35698/pg35698.txt"
+    },
+    {
+      "id": "s-q-130",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "If poetry comes not as naturally as the leaves to a tree, it had better not come at all.",
+      "attribution": "John Keats",
+      "tags": ["creative", "wired", "calming", "water"],
+      "source": "Letters of John Keats to His Family and Friends, ed. Sidney Colvin, 1891, to John Taylor, 1818",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/35698/pg35698.txt"
+    },
+    {
+      "id": "s-q-131",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "That which is creative must create itself.",
+      "attribution": "John Keats",
+      "tags": ["creative", "pre-task", "focusing", "fire"],
+      "source": "Letters of John Keats to His Family and Friends, ed. Sidney Colvin, 1891, to James Hessey, 9 October 1818",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/35698/pg35698.txt"
+    },
+    {
+      "id": "s-q-132",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "In Endymion, I leaped headlong into the sea, and thereby have become better acquainted with the Soundings, the quicksands, and the rocks, than if I had stayed upon the green shore…",
+      "attribution": "John Keats",
+      "tags": ["creative", "anxious", "hype", "pre-task", "water"],
+      "source": "Letters of John Keats to His Family and Friends, ed. Sidney Colvin, 1891, to James Hessey, 9 October 1818",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/35698/pg35698.txt"
+    },
+    {
+      "id": "s-q-133",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "For a conscious being, to exist is to change, to change is to mature, to mature is to go on creating oneself endlessly.",
+      "attribution": "Henri Bergson",
+      "tags": ["creative", "sad", "perspective", "wind"],
+      "source": "Creative Evolution, 1907, trans. Arthur Mitchell 1911, Chapter I",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/26163/pg26163.txt"
+    },
+    {
+      "id": "s-q-134",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Genius, in truth, means little more than the faculty of perceiving in an unhabitual way.",
+      "attribution": "William James",
+      "tags": ["creative", "flat", "perspective", "wind"],
+      "source": "The Principles of Psychology, Vol. 2, 1890, Chapter XIX",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/57634/pg57634.txt"
+    },
+    {
+      "id": "s-q-135",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "True beauty could be discovered only by one who mentally completed the incomplete.",
+      "attribution": "Kakuzō Okakura",
+      "tags": ["creative", "frustrated", "self-compassion", "void"],
+      "source": "The Book of Tea, 1906, Chapter IV, The Tea-Room",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/769/pg769.txt"
+    },
+    {
+      "id": "s-q-136",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The Present is the moving Infinity, the legitimate sphere of the Relative. Relativity seeks Adjustment; Adjustment is Art.",
+      "attribution": "Kakuzō Okakura",
+      "tags": ["creative", "scattered", "grounding", "water"],
+      "source": "The Book of Tea, 1906, Chapter III, Taoism and Zennism",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/769/pg769.txt"
+    },
+    {
+      "id": "s-q-137",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Prose = words in their best order; poetry = the best words in the best order.",
+      "attribution": "Samuel Taylor Coleridge",
+      "tags": ["creative", "pre-task", "focusing", "earth"],
+      "source": "Specimens of the Table Talk of Samuel Taylor Coleridge, 1835",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/8489/pg8489.txt"
+    },
+    {
+      "id": "s-q-138",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Have you known how to take repose, you have done more than he who has taken empires and cities.",
+      "attribution": "Michel de Montaigne",
+      "tags": ["creative", "wired", "self-compassion", "void"],
+      "source": "Essays, trans. Charles Cotton 1685-86, Book III, Chapter XIII, Of Experience",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/3600/pg3600.txt"
+    },
+    {
+      "id": "s-q-139",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The glorious masterpiece of man is to live to purpose.",
+      "attribution": "Michel de Montaigne",
+      "tags": ["creative", "scattered", "focusing", "earth"],
+      "source": "Essays, trans. Charles Cotton 1685-86, Book III, Chapter XIII, Of Experience",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/3600/pg3600.txt"
+    },
+    {
+      "id": "s-q-140",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "Idleness so called, which does not consist in doing nothing, but in doing a great deal not recognised in the dogmatic formularies of the ruling class, has as good a right to state its position as industry itself.",
+      "attribution": "Robert Louis Stevenson",
+      "tags": ["creative", "overwhelmed", "self-compassion", "void"],
+      "source": "Virginibus Puerisque, 1881, An Apology for Idlers",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/386/pg386.txt"
+    },
+    {
+      "id": "s-q-141",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "There is nothing worth thinking but it has been thought before; we must only try to think it again.",
+      "attribution": "Johann Wolfgang von Goethe",
+      "tags": ["creative", "frustrated", "perspective", "wind"],
+      "source": "Maxims and Reflections, trans. T. Bailey Saunders 1893, Life and Character, No. 1",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/33670/pg33670.txt"
+    },
+    {
+      "id": "s-q-142",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "How can a man come to know himself? Never by thinking, but by doing.",
+      "attribution": "Johann Wolfgang von Goethe",
+      "tags": ["creative", "scattered", "pre-task", "fire"],
+      "source": "Maxims and Reflections, trans. T. Bailey Saunders 1893, Life and Character, No. 2",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/33670/pg33670.txt"
+    },
+    {
+      "id": "s-q-143",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The artist must be not the judge of his characters and of their conversations, but merely an impartial witness.",
+      "attribution": "Anton Chekhov",
+      "tags": ["creative", "post-conflict", "calming", "water"],
+      "source": "Letters of Anton Chekhov to His Family and Friends, trans. Constance Garnett 1920, to A. S. Suvorin, 30 May 1888",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/6408/pg6408.txt"
+    },
+    {
+      "id": "s-q-144",
+      "type": "quote",
+      "source_type": "curated",
+      "text": "The greatest thing a human soul ever does in this world is to see something, and tell what it saw in a plain way.",
+      "attribution": "John Ruskin",
+      "tags": ["creative", "overwhelmed", "grounding", "earth"],
+      "source": "Modern Painters, Vol. III, 1856, Part IV, Chapter XVI, Of Modern Landscape",
+      "evidence_url": "https://www.gutenberg.org/cache/epub/38923/pg38923.txt"
+    },
+    {
+      "id": "s-r-01",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "You don't need a good idea. You need a bad first version you can look at. Make the ugly one on purpose, then improve something real.",
+      "attribution": "Reframe · Bad first version",
+      "tags": ["creative", "flat", "pre-task", "energizing", "fire"]
+    },
+    {
+      "id": "s-r-02",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "Closed in usually means same room, same feed, same route. Change one input today: a walk, a book off your lane, a different window. New sight comes from new material.",
+      "attribution": "Reframe · Change one input",
+      "tags": ["creative", "flat", "perspective", "wind"]
+    },
+    {
+      "id": "s-r-03",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "Write ten ideas and let nine be terrible. The rule is quantity. The good one hides behind the obvious ones, and you only reach it by spending them.",
+      "attribution": "Reframe · Ten bad ideas",
+      "tags": ["creative", "scattered", "pre-task", "focusing", "fire"]
+    },
+    {
+      "id": "s-r-04",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "Some days the well is low. That isn't a verdict on you; it's a season. Do the maintenance work and let it fill. It always has before.",
+      "attribution": "Reframe · Low tide",
+      "tags": ["creative", "flat", "sad", "self-compassion", "water"]
+    },
+    {
+      "id": "s-r-05",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "If the whole thing feels too big to imagine, shrink the canvas. One screen, one paragraph, one sketch. Small edges make room to play.",
+      "attribution": "Reframe · Smaller canvas",
+      "tags": ["creative", "overwhelmed", "pre-task", "focusing", "earth"]
+    },
+    {
+      "id": "s-r-06",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "You're trying to prove something, and proving shuts the door. Make this one for fun. No one will see it unless you choose.",
+      "attribution": "Reframe · Play, not prove",
+      "tags": ["creative", "anxious", "flat", "self-compassion", "void"]
+    },
+    {
+      "id": "s-r-07",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "Pick something you admire and ask how they made it, not whether you could. The how is a doorway. The whether is a wall.",
+      "attribution": "Reframe · Steal the question",
+      "tags": ["creative", "flat", "perspective", "wind"]
+    },
+    {
+      "id": "s-r-08",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "Look at the farthest thing you can see for a full minute. Eyes that only see a screen start thinking like one. Give them distance.",
+      "attribution": "Reframe · The far window",
+      "tags": ["creative", "wired", "overwhelmed", "grounding", "calming", "earth"]
+    },
+    {
+      "id": "s-r-09",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "Tired, short on time, one hour before work? Good. Make that the brief. Tight limits force the ideas that open ones never ask for.",
+      "attribution": "Reframe · Constraint as fuel",
+      "tags": ["creative", "frustrated", "pre-task", "energizing", "fire"]
+    },
+    {
+      "id": "s-r-10",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "Find three things you never noticed in a room you know by heart. Imagination is mostly attention. Practice it where you are.",
+      "attribution": "Reframe · Notice three things",
+      "tags": ["creative", "flat", "scattered", "grounding", "earth"]
+    },
+    {
+      "id": "s-r-11",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "Picture the thing you'd build if this went well for five years. Don't plan it. Just let yourself see it. Wanting something big is allowed.",
+      "attribution": "Reframe · Five years out",
+      "tags": ["creative", "flat", "perspective", "hype", "wind"]
+    },
+    {
+      "id": "s-r-12",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "Leave it mid-sentence tonight. Stopping where you know what comes next makes tomorrow's start easy and keeps the idea warm while you rest.",
+      "attribution": "Reframe · Unfinished is fine",
+      "tags": ["creative", "late-night", "self-compassion", "calming", "water"]
+    },
+    {
+      "id": "s-r-13",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "Ask it the way a kid would: why is it like this, what if it weren't? Questions without expertise open doors experts walk past.",
+      "attribution": "Reframe · Ask a child's question",
+      "tags": ["creative", "flat", "perspective", "wind"]
+    },
+    {
+      "id": "s-r-14",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "You've been gripping the idea too tight to see it. Set it down, do something with your hands, and come back. It will look different.",
+      "attribution": "Reframe · Open hands",
+      "tags": ["creative", "frustrated", "scattered", "calming", "water"]
+    },
+    {
+      "id": "s-r-15",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "Feeling boxed in is often a sign you've outgrown the box. That's not failure. It's information about how much room you need next.",
+      "attribution": "Reframe · Room to want",
+      "tags": ["creative", "frustrated", "sad", "perspective", "void"]
+    },
+    {
+      "id": "s-r-16",
+      "type": "reframe",
+      "source_type": "ai-generated",
+      "text": "The horizon is wide today. Don't spend it on chores. Put this hour toward the thing only you would make.",
+      "attribution": "Reframe · Momentum day",
+      "tags": ["creative", "hype", "focusing", "pre-task", "fire"]
     }
   ]
 }
